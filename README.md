@@ -13,12 +13,13 @@
 Estudo **Análise e Desenvolvimento de Sistemas** e gosto de criar projetos do zero para aprender como as coisas funcionam por dentro.
 
 - 🏠 Em casa mantenho um servidor **Proxmox** com servidores de jogos (Pterodactyl), Prometheus e Grafana, Pi-hole e uma IA local
+- 🏢 Projeto mais recente: [**MiniCorp**](https://github.com/ryanbworks/minicorp-ad), uma empresa fictícia com domínio Active Directory (Samba), pastas por setor e painel em C# com ASP.NET Core
 
 ## Tecnologias
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,nodejs,js,ts,react,tailwind,cpp" alt="Python, FastAPI, Node.js, JavaScript, TypeScript, React, Tailwind CSS e C++"><br>
-  <img src="https://skillicons.dev/icons?i=mysql,docker,linux,prometheus,grafana,githubactions,cmake,git" alt="MySQL, Docker, Linux, Prometheus, Grafana, GitHub Actions, CMake e Git">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,cs,dotnet,cpp,nodejs,js,ts,react,tailwind" alt="Python, FastAPI, C#, .NET, C++, Node.js, JavaScript, TypeScript, React e Tailwind CSS"><br>
+  <img src="https://skillicons.dev/icons?i=mysql,docker,linux,ansible,prometheus,grafana,githubactions,cmake,git" alt="MySQL, Docker, Linux, Ansible, Prometheus, Grafana, GitHub Actions, CMake e Git">
 </p>
 
 <details>
@@ -26,6 +27,6 @@ Estudo **Análise e Desenvolvimento de Sistemas** e gosto de criar projetos do z
 
 <br>
 
-I'm a Systems Analysis and Development student in Brazil. I write software and run a Proxmox server at home with game servers, monitoring and a local AI. My projects include a self-hosted second brain with a local LLM, a native Windows launcher in C++20, a Discord ticket bot and a job search assistant.
+I'm a Systems Analysis and Development student in Brazil. I write software and run a Proxmox server at home with game servers, monitoring and a local AI. My projects include a self-hosted second brain with a local LLM, a native Windows launcher in C++20, a Discord ticket bot, a job search assistant and [MiniCorp](https://github.com/ryanbworks/minicorp-ad), an Active Directory lab with Samba and an ASP.NET Core admin panel.
 
 </details>
