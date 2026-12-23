@@ -1,24 +1,31 @@
-# Ryan Barreto
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Ryan Barreto: estudante de ADS, desenvolvimento, homelab e IA local">
+</p>
 
-Estudo Análise e Desenvolvimento de Sistemas. Em casa mantenho um servidor Proxmox com servidores de jogos (Pterodactyl), Prometheus e Grafana, Pi-hole e uma IA local.
+<p align="center">
+  <a href="https://www.linkedin.com/in/ryan-barreto-5998a643a/"><img src="https://img.shields.io/badge/LinkedIn-6d5bd0?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://ryanbarreto.dev"><img src="https://img.shields.io/badge/Portf%C3%B3lio-5865d2?style=for-the-badge" alt="Portfólio: ryanbarreto.dev"></a>
+  <a href="mailto:contato@ryanbarreto.dev"><img src="https://img.shields.io/badge/contato%40ryanbarreto.dev-3b6fd4?style=for-the-badge" alt="E-mail: contato@ryanbarreto.dev"></a>
+</p>
 
-### Projetos
+## Sobre mim
 
-**[native-game-launcher](https://github.com/ryanbworks/native-game-launcher)**: launcher de Minecraft para Windows, feito em C++20 direto na API do Win32, sem framework. Instala o jogo, sincroniza os mods e se atualiza sozinho, voltando para a versão anterior se a nova não abrir.
+Estudo **Análise e Desenvolvimento de Sistemas** e gosto de criar projetos do zero para aprender como as coisas funcionam por dentro.
 
-**constela**: segundo cérebro com IA local. Guarda pessoas, notas, estudos e hábitos, e dá para registrar tudo pelo chat. FastAPI, React e Ollama.
+- 🏠 Em casa mantenho um servidor **Proxmox** com servidores de jogos (Pterodactyl), Prometheus e Grafana, Pi-hole e uma IA local
 
-**[discord-ticket-system](https://github.com/ryanbworks/discord-ticket-system)**: bot de atendimento por tickets, usado em produção num servidor de roleplay. Node.js e MySQL.
+## Tecnologias
 
-Também estou construindo a **Aplot Cloud**, uma hospedagem de bots e aplicações pequenas, com NestJS, Next.js e PostgreSQL. O código é fechado.
-
-### Contato
-
-[LinkedIn](https://www.linkedin.com/in/ryan-barreto-5998a643a/) · [ryanbarretod@hotmail.com](mailto:ryanbarretod@hotmail.com)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,nodejs,js,ts,react,tailwind,cpp" alt="Python, FastAPI, Node.js, JavaScript, TypeScript, React, Tailwind CSS e C++"><br>
+  <img src="https://skillicons.dev/icons?i=mysql,docker,linux,prometheus,grafana,githubactions,cmake,git" alt="MySQL, Docker, Linux, Prometheus, Grafana, GitHub Actions, CMake e Git">
+</p>
 
 <details>
-<summary>English</summary>
+<summary>🇺🇸 English</summary>
 
-I'm a Systems Analysis and Development student in Brazil. I write software and run a Proxmox server at home with game servers, monitoring and a local AI. The projects above include a native Windows launcher in C++20, a self-hosted second brain with a local LLM and a Discord ticket bot.
+<br>
+
+I'm a Systems Analysis and Development student in Brazil. I write software and run a Proxmox server at home with game servers, monitoring and a local AI. My projects include a self-hosted second brain with a local LLM, a native Windows launcher in C++20, a Discord ticket bot and a job search assistant.
 
 </details>
